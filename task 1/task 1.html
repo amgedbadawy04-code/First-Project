@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Task</title>
+  </head>
+      <body>
+    <!-- The code snippet is creating a basic HTML page with various elements and content. -->
+    
+    <h1>Task lesson 1</h1>
+    <img
+      src="/HTML//lesson 1/th.jpeg"
+      alt="beauty-show"
+      height="600px"
+      width="100%"
+    />
+    <a href="www.google.com" target="_blank">google</a>
+    <a href="index.html" target="_blank">home</a>
+    <a href="about.html" target="_blank">about</a>
+    <hr />
+
+    <h2>About Page</h2>
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Enim at cum
+      repellendus atque cumque, a, libero odio sint, modi dicta deserunt? Vitae
+      quam harum molestias dolorem illo molestiae laborum aspernatur. Lorem,
+      ipsum dolor sit amet consectetur adipisicing elit. Enim at cum repellendus
+      atque cumque, a, libero odio sint, modi dicta deserunt? Vitae quam harum
+      molestias dolorem illo molestiae laborum aspernatur. Lorem, ipsum dolor
+      sit amet consectetur adipisicing elit. Enim at cum repellendus atque
+      cumque, a, libero odio sint, modi dicta deserunt? Vitae quam harum
+      molestias dolorem illo molestiae laborum aspernatur.
+    </p>
+
+    <!-- 
+=================
+Lesson One =>{list, table ,  iframe }
+================
+-->
+    <hr />
+    <h1>Task of Lesson 2</h1>
+    <ul>
+      <li>Eygpt</li>
+      <li>USA</li>
+      <li>
+        JA
+        <ul>
+          <li>Mansoura</li>
+          <li>Cairo</li>
+          <li>Alex</li>
+        </ul>
+      </li>
+    </ul>
+
+    <ol type="I">
+      <li>Name</li>
+      <li>Address</li>
+      <li>Job</li>
+    </ol>
+
+    <dl>
+      <dt>Eygpt</dt>
+      <dd>Come to eygpt</dd>
+      <dd>Eygpt</dd>
+      <dd>Come to eygpt</dd>
+      <dd>Eygpt</dd>
+      <dt>Come to eygpt</dt>
+      <dd>Eygpt</dd>
+      <dd>Come to eygpt</dd>
+      <dd>Eygpt</dd>
+    </dl>
+
+    <!-- table -->
+
+    <table border="2px">
+      <caption >
+       <h1>Front End</h1>
+      </caption>
+      <thead>
+        <tr>
+          <th>Basics</th>
+          <th>Intermediate</th>
+          <th>Advanced</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Html</td>
+          <td>problem solving</td>
+          <td>SPA</td>
+        </tr>
+        <tr>
+          <td>css</td>
+          <td>data Structure</td>
+          <td>css framworks</td>
+        </tr>
+        <tr>
+          <td>Js</td>
+          <td>Brwoser DevTools</td>
+          <td>package manager</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">
+            If You end all of these you will be a good front end developer
+          </td>
+        </tr>
+      </tfoot>
+    </table>
+
+
+    <pre>
+  Hello brother :D
+    </pre>
+    <iframe
+      src="http://127.0.0.1:5500/index.html"
+      frameborder="1"
+      width="800px"
+      height="400px"
+    ></iframe>
+    <!-- 
+=================
+lesson three =>{form}
+================
+-->
+    <hr />
+    <h1>Task of Lesson 3</h1>
+
+    <form action="" method="get" novalidate target="_blank">
+      <fieldset>
+        <legend>User Data</legend>
+        <label>userName</label>
+        <input
+          type="text"
+          required
+          placeholder="enter your userName"
+          name="name"
+          autofocus
+        />
+        <br />
+
+        <label>Eamil </label>
+        <input
+          type="email"
+          placeholder="enter your password"
+          value="mo@gmail.com"
+          required
+          name="eamil"
+          disabled
+        />
+
+        <br />
+
+        <label>password </label>
+        <input
+          type="password"
+          required
+          placeholder="enter your password"
+          name="pass"
+          minlength="10"
+          maxlength="12"
+        />
+        <br />
+        <label>Confirm Password </label>
+        <input
+          type="password"
+          required
+          placeholder="Confirm password"
+          name="pass"
+          minlength="10"
+          maxlength="12"
+        />
+      </fieldset>
+
+      <br />
+      <div>
+        <label>color </label>
+        <input type="color" name="color" />
+      </div>
+      <br />
+      <div>
+        <label>range </label>
+        <input type="range" min="0" max="100" step="10" value="0" />
+      </div>
+      <br />
+      <div>
+        <label>number </label>
+        <input type="number" min="0" max="20" step="2" />
+      </div>
+      <br />
+      <div>
+        <label>hidden </label>
+        <input type="hidden" value="123" />
+      </div>
+      <br />
+      <div>
+        <label>Read only </label>
+        <input type="text" readonly value="hi mohamed" />
+      </div>
+      <hr />
+
+      <div>
+        <input id="win" type="radio" name="OS" value="Windows" checked />
+        <label for="win">windows</label>
+      </div>
+      <div>
+        <input id="mac" type="radio" name="OS" value="Mac" />
+        <label for="mac">Mac</label>
+      </div>
+      <div>
+        <input id="lin" type="radio" name="OS" value="Linux" />
+        <label for="lin">Linux</label>
+      </div>
+
+      <hr />
+      <div>
+        <input
+          id="html"
+          type="checkbox"
+          name="languages"
+          value="Html"
+          checked
+        />
+        <label for="html">Html</label>
+      </div>
+      <div>
+        <input id="css" type="checkbox" name="languages" value="css" />
+        <label for="css">css</label>
+      </div>
+      <div>
+        <input id="js" type="checkbox" name="languages" value="js" />
+        <label for="js">js</label>
+      </div>
+      <hr />
+      <div>
+        <label for="num">number </label>
+        <input id="num" type="number" min="0" max="20" step="2" />
+      </div>
+      <label for="book">choose book</label>
+      <select name="book" id="book">
+        <optgroup label="romantic">
+          <option value="1">Book 1</option>
+          <option value="2">Book 2</option>
+          <option value="3">Book 3</option>
+        </optgroup>
+
+        <optgroup label="policy">
+          <option value="4">Book 4</option>
+          <option value="5" selected>Book 5</option>
+          <option value="6">Book 6</option>
+        </optgroup>
+        <optgroup label="van">
+          <option value="7">Book 7</option>
+          <option value="8">Book 8</option>
+          <option value="9">Book 9</option>
+        </optgroup>
+      </select>
+      <hr />
+      <textarea
+        name="text"
+        cols="30"
+        rows="10"
+        placeholder="just text"
+      ></textarea>
+
+      <div><label>CV</label><input type="file" /></div>
+      <hr />
+      <div><label>Search</label><input type="search" /></div>
+      <hr />
+      <div><label>url</label><input type="url" /></div>
+      <hr />
+      <div><label>data</label><input type="date" /></div>
+      <hr />
+
+      <div><label>time</label><input type="time" /></div>
+      <hr />
+      <div><label>month</label><input type="month" /></div>
+      <input list="programming" name="prog" />
+      <datalist id="programming">
+        <option value="html" />
+        <option value="css" />
+        <option value="js" />
+      </datalist>
+
+      <hr />
+      <input
+        type="submit"
+        value="save
+      "
+      />
+      <input
+        type="reset"
+        value="reset
+      "
+      />
+    </form>
+  </body>
+</html>
